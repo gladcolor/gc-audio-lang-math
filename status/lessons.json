@@ -73,26 +73,26 @@
  },
  "art/art-daily": {
   "counts": {
-   "done": 110,
+   "done": 124,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 110
+   "total": 124
   },
-  "fingerprint": "df35da5754b4",
+  "fingerprint": "0a29113daf1c",
   "label": "finished",
   "page": "https://shanchuan.org/middle/art/art-daily.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "One Beautiful Thing a Day",
    "zh": "每日拾美"
   },
-  "updated": "2026-11-23 04:47:54",
+  "updated": "2026-12-04 04:12:17",
   "verified": ""
  },
  "art/art-design": {
@@ -433,50 +433,76 @@
  },
  "ela/narrative-writing": {
   "counts": {
-   "done": 305,
+   "done": 259,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 305
+   "total": 259
   },
-  "fingerprint": "33b84404037e",
+  "fingerprint": "687548814023",
   "label": "finished",
   "page": "https://shanchuan.org/middle/ela/narrative-writing.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "en"
   ],
   "title": {
    "en": "Write a Story",
    "zh": "写记叙文"
   },
-  "updated": "2026-11-23 04:41:31",
+  "updated": "2026-12-04 11:04:03",
   "verified": ""
  },
- "ela/research-media": {
+ "ela/poetry": {
   "counts": {
-   "done": 283,
+   "done": 659,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 283
+   "total": 659
   },
-  "fingerprint": "442db1926bc9",
+  "fingerprint": "9d8344ac178e",
+  "label": "finished",
+  "page": "https://shanchuan.org/middle/ela/poetry.html",
+  "record_demand": true,
+  "record_langs": [
+   "zh",
+   "en"
+  ],
+  "title": {
+   "en": "Reading Poetry: Form, Sound & Meaning",
+   "zh": "读诗：形式、声音与意义"
+  },
+  "updated": "2026-12-02 13:26:16",
+  "verified": ""
+ },
+ "ela/research-media": {
+  "asr_handoffs": [
+   "F:\\labtmp_home\\asr-pending\\ela__research-media-1796332706194051100.txt"
+  ],
+  "counts": {
+   "done": 414,
+   "failed": 0,
+   "held": 0,
+   "missing": 0,
+   "old": 0,
+   "total": 414
+  },
+  "fingerprint": "a12d05625a93",
   "label": "finished",
   "page": "https://shanchuan.org/middle/ela/research-media.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Research & Media Literacy",
    "zh": "研究与媒介素养"
   },
-  "updated": "2026-11-23 04:43:32",
+  "updated": "2026-12-03 16:18:26",
   "verified": ""
  },
  "ela/text-structure": {
@@ -625,26 +651,26 @@
  },
  "math/circle-theorems": {
   "counts": {
-   "done": 417,
+   "done": 437,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 417
+   "total": 437
   },
-  "fingerprint": "0e858a0d6823",
+  "fingerprint": "1872b927eb0b",
   "label": "finished",
   "page": "https://shanchuan.org/middle/math/circle-theorems.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Circle Theorems",
    "zh": "圆的性质"
   },
-  "updated": "2026-11-23 04:47:06",
+  "updated": "2026-12-04 05:02:57",
   "verified": ""
  },
  "math/circles": {
@@ -1729,27 +1755,27 @@
  },
  "music/music-listening": {
   "counts": {
-   "done": 425,
+   "done": 426,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 425
+   "total": 426
   },
-  "fingerprint": "c34f44839794",
+  "fingerprint": "5a070009a6d1",
   "label": "finished",
   "page": "https://shanchuan.org/middle/music/music-listening.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "How to Listen: Great Music",
    "zh": "名曲欣赏：怎样听音乐"
   },
-  "updated": "2026-11-23 03:56:55",
-  "verified": "2026-11-23 04:34:30"
+  "updated": "2026-12-04 04:34:40",
+  "verified": ""
  },
  "music/music-pitch": {
   "counts": {
@@ -1849,26 +1875,26 @@
  },
  "yuwen/yw-expository": {
   "counts": {
-   "done": 266,
+   "done": 309,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 266
+   "total": 309
   },
-  "fingerprint": "ed7b4b4e01ce",
+  "fingerprint": "b7f8fed42f64",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-expository.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Reading Expository Texts",
    "zh": "说明文阅读"
   },
-  "updated": "2026-11-23 04:45:57",
+  "updated": "2026-12-04 01:24:21",
   "verified": ""
  },
  "yuwen/yw-hanzi": {
@@ -1920,28 +1946,31 @@
   "verified": ""
  },
  "yuwen/yw-modern-classics": {
+  "asr_handoffs": [
+   "F:\\labtmp_home\\asr-pending\\yuwen__yw-modern-classics-1796379058218790300.txt"
+  ],
   "counts": {
-   "done": 3159,
+   "done": 3315,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 3159
+   "total": 3315
   },
-  "fingerprint": "73fba1fee360",
+  "fingerprint": "3af071dc5fa1",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-modern-classics.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Modern Classics (Lu Xun, Zhu Ziqing …)",
    "zh": "现代文名篇（鲁迅、朱自清等）"
   },
-  "updated": "2026-11-23 03:58:45",
-  "verified": "2026-11-23 04:46:14"
+  "updated": "2026-12-04 05:10:59",
+  "verified": ""
  },
  "yuwen/yw-narrative": {
   "counts": {
@@ -1969,26 +1998,26 @@
  },
  "yuwen/yw-poems-7": {
   "counts": {
-   "done": 1067,
+   "done": 1071,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 1067
+   "total": 1071
   },
-  "fingerprint": "6604ba34231e",
+  "fingerprint": "96c9f7264378",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-poems-7.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Grade 7 Classical Poems",
    "zh": "七年级古诗词"
   },
-  "updated": "2026-11-23 04:48:23",
+  "updated": "2026-12-04 05:11:43",
   "verified": ""
  },
  "yuwen/yw-poems-8": {
@@ -2089,50 +2118,50 @@
  },
  "yuwen/yw-tang-poems": {
   "counts": {
-   "done": 436,
+   "done": 437,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 436
+   "total": 437
   },
-  "fingerprint": "f13cbfef7698",
+  "fingerprint": "6dc61afd6ab5",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-tang-poems.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Tang Poems: Images & Feelings",
    "zh": "唐诗鉴赏：意象与意境"
   },
-  "updated": "2026-11-23 04:45:46",
+  "updated": "2026-12-04 04:42:58",
   "verified": ""
  },
  "yuwen/yw-wenyan-7": {
   "counts": {
-   "done": 1858,
+   "done": 1863,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 1858
+   "total": 1863
   },
-  "fingerprint": "cc1d86014844",
+  "fingerprint": "1e49e6ad28f6",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-wenyan-7.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Grade 7 Classical Prose",
    "zh": "七年级文言文"
   },
-  "updated": "2026-11-23 04:49:16",
+  "updated": "2026-12-04 04:44:09",
   "verified": ""
  },
  "yuwen/yw-wenyan-8": {
@@ -2161,26 +2190,26 @@
  },
  "yuwen/yw-wenyan-9": {
   "counts": {
-   "done": 2005,
+   "done": 2013,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 2005
+   "total": 2013
   },
-  "fingerprint": "e385448ffef0",
+  "fingerprint": "7c3e6537657a",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-wenyan-9.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Grade 9 Classical Prose",
    "zh": "九年级文言文"
   },
-  "updated": "2026-11-23 04:50:31",
+  "updated": "2026-12-04 05:13:20",
   "verified": ""
  },
  "yuwen/yw-wenyan-basics": {
@@ -2209,26 +2238,26 @@
  },
  "yuwen/yw-wenyan-classics": {
   "counts": {
-   "done": 573,
+   "done": 681,
    "failed": 0,
    "held": 0,
    "missing": 0,
    "old": 0,
-   "total": 573
+   "total": 681
   },
-  "fingerprint": "0ae8ff0eaabe",
+  "fingerprint": "c39bc163fe6c",
   "label": "finished",
   "page": "https://shanchuan.org/middle/yuwen/yw-wenyan-classics.html",
   "record_demand": true,
   "record_langs": [
-   "en",
-   "zh"
+   "zh",
+   "en"
   ],
   "title": {
    "en": "Classical Prose Masterpieces",
    "zh": "文言名篇"
   },
-  "updated": "2026-11-23 04:50:18",
+  "updated": "2026-12-04 04:45:34",
   "verified": ""
  },
  "yuwen/yw-writing": {
