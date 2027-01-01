@@ -1,0 +1,2 @@
+/* read-aloud clips of this lesson - written by tts_worker.py */
+LabAudioManifest({"lesson": "math/strange-surfaces", "voice": "serena", "en": "0873acc5 08e1bca4 0f7bdd33 124471c0 18c304b0 1f0b864a 2203a851 244d7250 32a607ee 4489360a 5b01c38c 5cc691bb 60141f51 a2df7e1d a41bb69b d7d768ab df04f678 e65cd21e f9d72be7", "zh": "0161f464 1836ded5 196061c2 1f9a0469 35b2d311 3ff7ecfa 5169ca98 52d6a1a3 5696cb78 5c014ae4 65689427 763b27a8 7ade5f33 7f9de371 89bebd57 922150cd 97353adb 982264cb a16f6e40 a9f5c50e b240174f c07d360b d8a3f0ce df2e7e2b f66e4a65 f91dd5fd"});
